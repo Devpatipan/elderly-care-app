@@ -1,17 +1,19 @@
 {
   "expo": {
-    "name": "ดูแลผู้สูงอายุ",
+    "name": "ดูแลผู้สูงอายุ (BETA)",
     "slug": "elderly-care-app",
     "scheme": "elderlycare",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
     "platforms": [
       "ios",
       "android",
       "web"
     ],
     "splash": {
+      "image": "./assets/splash-icon.png",
       "backgroundColor": "#0EA5A4",
       "resizeMode": "contain"
     },
@@ -28,10 +30,16 @@
       }
     },
     "android": {
-      "package": "com.anonymous.elderlycareapp"
+      "package": "com.anonymous.elderlycareapp",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0EA5A4"
+      }
     },
     "web": {
-      "bundler": "metro"
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
     },
     "plugins": [
       "expo-font",
